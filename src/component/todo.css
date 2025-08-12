@@ -1,0 +1,37 @@
+body {
+    background-color: rgb(237, 227, 232);
+}
+
+.h {
+    text-align: center;
+    box-shadow: 2px 1.5em solid;
+}
+.button {
+    background-color: rgb(216, 208, 194);
+    padding: 20px;
+    border-color: black;
+
+}
+.task {
+    padding: 20px;
+    border: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    border-color: black;
+   
+}
+
+.main {
+    margin: 90px;
+    background-color: rgb(199, 185, 211);
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 30px;
+    border: 40px;
+    
+}
+
+
+  
+  
